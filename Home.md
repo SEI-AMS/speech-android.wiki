@@ -16,7 +16,7 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 speech-android is an Android app speech recognition client (cloudlet-ready app) for KD-Cloudlet:
 
 * Loads a audio file from the file system using a file browsing activity
-* Locates a cloudlet that has a [speech recognition server] ((https://github.com/SEI-AMS/speech-server)
+* Locates a cloudlet that has a [speech recognition server] (https://github.com/SEI-AMS/speech-server)
 * Sends the audio file for translation into text
 * Receives and displays the response text
 
