@@ -11,3 +11,13 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 - [speech-server](https://github.com/SEI-AMS/speech-server) (Test server: Speech Recognition Server based on [Sphinx](http://cmusphinx.sourceforge.net/))
 - [speech-android](https://github.com/SEI-AMS/speech-android) (Test client: Speech Recognition Client)
 
+# speech-android
+
+speech-android is an Android app speech recognition client (cloudlet-ready app) for KD-Cloudlet:
+
+* Loads a audio file from the file system using a file browsing activity
+* Locates a cloudlet that has a [speech recognition server] ((https://github.com/SEI-AMS/speech-server)
+* Sends the audio file for translation into text
+* Receives and displays the response text
+
+Details on how to create cloudlet-ready apps are available at [client-lib-android](https://github.com/SEI-AMS/client-lib-android).
