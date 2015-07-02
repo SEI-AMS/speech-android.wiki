@@ -17,7 +17,7 @@ speech-android is a speech recognition client (cloudlet-ready Android app) for K
 
 * Loads a audio file from the file system using a file browsing activity
 * Locates a cloudlet that has a [speech recognition server (Service VM)] (https://github.com/SEI-AMS/speech-server)
-* Sends the audio file for translation into text
+* Sends the audio file to the speech recognition server for translation into text
 * Receives and displays the response text
 
 Details on how to create cloudlet-ready apps are available at [client-lib-android](https://github.com/SEI-AMS/client-lib-android).
